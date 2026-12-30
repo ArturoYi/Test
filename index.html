@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>极简待办清单</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="todo-core.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="app">
+    <h1>极简待办清单</h1>
+
+    <form id="todo-form" novalidate>
+      <label for="todo-input">待办内容</label>
+      <div class="form-row">
+        <input id="todo-input" name="todo" type="text" autocomplete="off"
+               placeholder="例如：买牛奶" aria-describedby="todo-error" />
+        <button type="submit" class="add-button">添加</button>
+      </div>
+    </form>
+
+    <p id="todo-error" role="alert" hidden></p>
+
+    <p id="empty-state">暂无待办</p>
+    <ul id="todo-list" aria-label="待办列表" hidden></ul>
+  </main>
+</body>
+</html>
